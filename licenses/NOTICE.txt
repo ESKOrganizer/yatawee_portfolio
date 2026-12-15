@@ -1,0 +1,6 @@
+Yatawee Patanajongrag • Portfolio
+
+Images and lettering originate in the supplied artwork, Copy (3).pdf.
+Cy Grotesk Key and Klemer Display are embedded subsets. No separate license to reuse the fonts is granted.
+The Thai text uses Noto Sans Thai. License included.
+GSAP and ScrollTrigger are subject to https://gsap.com/standard-license/.
